@@ -1,3 +1,2 @@
-for (procurarMusica of playlistDetalhada){
-//     console.log(`${procurarMusica.artista}, ${procurarMusica.titulo}, ${procurarMusica.duracao}, ${procurarMusica.curtida}`);
-// };
+reproduzindo_som = filaDeReproducao.shift();
+// console.log(`${filaDeReproducao}`);
